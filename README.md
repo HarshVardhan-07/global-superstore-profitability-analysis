@@ -59,7 +59,7 @@ This project analyzes key factors driving profit loss and identifies actionable 
 
 ## 🖼️ Dashboard Preview
 
-![Dashboard](images/dashboard)
+![Dashboard](image/dashboard.png)
 
 ---
 
